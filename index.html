@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>⚠️ Condiciones del Servicio</title>
+  <style>
+    :root{
+      --bg:#0b1220; --card:rgba(255,255,255,.07); --line:rgba(255,255,255,.14);
+      --text:rgba(255,255,255,.92); --muted:rgba(255,255,255,.72);
+      --accent:#ffd166; --ok:#22c55e; --warn:#fb7185;
+      --shadow:0 18px 60px rgba(0,0,0,.45);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; padding:24px; min-height:100vh; display:grid; place-items:center;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:var(--text);
+      background:
+        radial-gradient(900px 500px at 20% 10%, rgba(255,209,102,.18), transparent 55%),
+        radial-gradient(900px 500px at 90% 20%, rgba(34,197,94,.14), transparent 52%),
+        linear-gradient(160deg, #070b14 0%, #0b1220 60%, #070b14 100%);
+    }
+    .box{
+      width:min(820px,100%); background:var(--card); border:1px solid var(--line);
+      border-radius:22px; padding:18px; box-shadow:var(--shadow);
+    }
+    .top{display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap;}
+    .badge{
+      display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px;
+      border:1px solid var(--line); background:rgba(0,0,0,.18); color:var(--accent); font-weight:800;
+    }
+    .grid{margin-top:14px; display:grid; gap:12px; grid-template-columns:1fr;}
+    @media (min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+    .card{
+      border:1px solid var(--line); border-radius:18px; padding:14px; background:rgba(0,0,0,.14);
+    }
+    .h{display:flex; gap:10px; align-items:center; margin:0 0 8px; font-weight:800}
+    .dot{width:10px;height:10px;border-radius:99px;background:var(--ok); box-shadow:0 0 0 4px rgba(34,197,94,.12)}
+    .dot.warn{background:var(--warn); box-shadow:0 0 0 4px rgba(251,113,133,.12)}
+    ul{margin:0; padding-left:18px; color:var(--muted); line-height:1.5}
+    code{background:rgba(255,255,255,.08); padding:2px 6px; border-radius:8px; border:1px solid var(--line); color:var(--text)}
+    .footer{
+      margin-top:12px; padding:12px; border-radius:16px; border:1px solid rgba(251,113,133,.35);
+      background:rgba(251,113,133,.10); color:rgba(255,255,255,.86); font-size:14px;
+    }
+  </style>
+</head>
+<body>
+  <section class="box">
+    <div class="top">
+      <span class="badge">⚠️ CONDICIONES DEL SERVICIO</span>
+      <span style="color:var(--muted); font-size:13px;">Cumple las reglas para tener soporte</span>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="h"><span class="dot"></span> PERFIL</div>
+        <ul>
+          <li>Se puede configurar nombre luego del número.</li>
+          <li>Ejemplo: <code>2 CARLOS</code></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="h"><span class="dot warn"></span> NO CAMBIAR CLAVES</div>
+        <ul>
+          <li>No cambiar <strong>PIN</strong> ni <strong>contraseña</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="card" style="grid-column:1/-1;">
+        <div class="h"><span class="dot"></span> USO</div>
+        <ul>
+          <li>Hasta <strong>2 dispositivos</strong> por cuenta.</li>
+          <li>Solo <strong>1 pantalla</strong> a la vez en cada cuenta.</li>
+          <li>El soporte aplica solo si se respeta esta condición.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      ⚠️ Si se cambian claves o se usa más de 1 pantalla a la vez, el soporte no aplica.
+    </div>
+  </section>
+</body>
+</html>
